@@ -35,12 +35,12 @@ Git · JUnit testing · Xcode · VS Code · IntelliJ · Eclipse · SQLite
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 23 hrs 4 mins
+Total Time: 17 hrs 2 mins
 
-Python        9 hrs 48 mins   ██████████▓░░░░░░░░░░░░░░   42.49 %
-Image (svg)   8 hrs 18 mins   █████████░░░░░░░░░░░░░░░░   35.99 %
-Unknown       4 hrs 44 mins   █████░░░░░░░░░░░░░░░░░░░░   20.49 %
-CSV           0 hrs 14 mins   ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.03 %
+Python        8 hrs 20 mins   ████████████▒░░░░░░░░░░░░   48.95 %
+Unknown       4 hrs 43 mins   ███████░░░░░░░░░░░░░░░░░░   27.71 %
+Image (svg)   3 hrs 44 mins   █████▒░░░░░░░░░░░░░░░░░░░   21.94 %
+CSV           0 hrs 14 mins   ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.39 %
 Markdown      0 hrs 0 mins    ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
 ```
 
